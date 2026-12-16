@@ -1,0 +1,662 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Umbrella Games - Encontre seus jogos favoritos para PC, PlayStation, Xbox e Nintendo.">
+
+    <meta name="theme-color" content="#111018">
+
+    <title>Umbrella Games | Sua Loja de Jogos</title>
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="CSS/style.css">
+<script src="js/script.js" defer></script>
+    <!-- JavaScript externo -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- =====================================
+         CABEÇALHO E NAVEGAÇÃO
+    ====================================== -->
+
+    <header id="cabecalho">
+
+        <div class="container cabecalho-conteudo">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-icone">UG</span>
+                <span>UMBRELLA <strong>GAMES</strong></span>
+            </a>
+
+            <nav class="menu-principal" aria-label="Navegação principal">
+                <a href="#inicio">Início</a>
+                <a href="#catalogo">Jogos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="acoes-cabecalho">
+
+                <button type="button" id="btnAbrirCarrinho">
+                    🛒 Carrinho
+                    <span id="contadorCarrinho">0</span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =====================================
+             BANNER PRINCIPAL
+        ====================================== -->
+
+        <section id="inicio" class="banner-principal">
+
+            <div class="container banner-conteudo">
+
+                <div class="banner-texto">
+
+                    <span class="etiqueta">BEM-VINDO À UMBRELLA GAMES</span>
+
+                    <h1>
+                        SEU PRÓXIMO
+                        <span>LEVEL</span>
+                        COMEÇA AQUI.
+                    </h1>
+
+                    <p>
+                        Descubra novos mundos, explore grandes aventuras
+                        e encontre seus jogos favoritos em um só lugar.
+                    </p>
+
+                    <a href="#catalogo" class="botao-principal">
+                        EXPLORAR JOGOS
+                    </a>
+
+                </div>
+
+                <div class="banner-imagem">
+                    <img
+                        src="imagens/banner.jpg"
+                        alt="Banner promocional da Umbrella Games">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CATEGORIAS
+        ====================================== -->
+
+        <section class="secao-categorias">
+
+            <div class="container">
+
+                <h2>Explore por plataforma</h2>
+
+                <div class="categorias-lista">
+
+                    <button type="button" class="categoria-btn" data-plataforma="PC">
+                        PC
+                    </button>
+
+                    <button type="button" class="categoria-btn" data-plataforma="PlayStation">
+                        PlayStation
+                    </button>
+
+                    <button type="button" class="categoria-btn" data-plataforma="Xbox">
+                        Xbox
+                    </button>
+
+                    <button type="button" class="categoria-btn" data-plataforma="Nintendo">
+                        Nintendo
+                    </button>
+
+                    <button type="button" class="categoria-btn" data-plataforma="Todos">
+                        Todos os jogos
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CATÁLOGO DE PRODUTOS
+        ====================================== -->
+
+        <section id="catalogo" class="secao-catalogo">
+
+            <div class="container">
+
+                <div class="titulo-secao">
+
+                    <span class="etiqueta">NOSSO CATÁLOGO</span>
+
+                    <h2>Encontre seu próximo jogo</h2>
+
+                    <p>
+                        Os melhores jogos estão esperando por você.
+                    </p>
+
+                </div>
+
+
+                <!-- BUSCA E FILTROS -->
+
+                <div class="filtros-catalogo">
+
+                    <div class="campo-busca">
+
+                        <label for="buscaProduto">Buscar jogo</label>
+
+                        <input
+                            type="search"
+                            id="buscaProduto"
+                            placeholder="Digite o nome do jogo..."
+                            autocomplete="off">
+
+                    </div>
+
+
+                    <div class="campo-filtro">
+
+                        <label for="filtroPlataforma">Plataforma</label>
+
+                        <select id="filtroPlataforma">
+                            <option value="Todos">Todas</option>
+                            <option value="PC">PC</option>
+                            <option value="PlayStation">PlayStation</option>
+                            <option value="Xbox">Xbox</option>
+                            <option value="Nintendo">Nintendo</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-filtro">
+
+                        <label for="filtroCategoria">Categoria</label>
+
+                        <select id="filtroCategoria">
+                            <option value="Todos">Todas</option>
+                            <option value="Ação">Ação</option>
+                            <option value="Aventura">Aventura</option>
+                            <option value="Corrida">Corrida</option>
+                            <option value="RPG">RPG</option>
+                            <option value="Esporte">Esporte</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LISTA DE JOGOS -->
+
+                <div id="listaProdutos" class="grade-produtos">
+
+
+                    <!-- PRODUTO 1 -->
+
+                    <article
+                        class="card-produto"
+                        data-id="1"
+                        data-nome="God of War Ragnarök"
+                        data-plataforma="PlayStation"
+                        data-categoria="Ação"
+                        tabindex="0">
+
+                        <div class="produto-imagem">
+
+                            <img
+                                src="imagens/jogo1.jpg"
+                                data-hover="imagens/jogo1-hover.jpg"
+                                alt="Capa do jogo God of War Ragnarök">
+
+                            <span class="selo-produto">DESTAQUE</span>
+
+                        </div>
+
+                        <div class="produto-informacoes">
+
+                            <span class="produto-plataforma">PlayStation</span>
+
+                            <h3>God of War Ragnarök</h3>
+
+                            <p class="produto-categoria">Ação e aventura</p>
+
+                            <p class="produto-preco">R$ 199,90</p>
+
+                            <div class="produto-acoes">
+
+                                <button
+                                    type="button"
+                                    class="btn-detalhes"
+                                    data-id="1">
+                                    Ver detalhes
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="btn-adicionar"
+                                    data-id="1">
+                                    Adicionar ao carrinho
+                                </button>
+
+                            </div>
+
+                            <div class="detalhes-produto" hidden>
+                                <p>
+                                    Uma aventura épica pela mitologia nórdica,
+                                    acompanhando Kratos e Atreus.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 2 -->
+
+                    <article
+                        class="card-produto"
+                        data-id="2"
+                        data-nome="Forza Horizon 5"
+                        data-plataforma="Xbox"
+                        data-categoria="Corrida"
+                        tabindex="0">
+
+                        <div class="produto-imagem">
+
+                            <img
+                                src="imagens/jogo2.jpg"
+                                data-hover="imagens/jogo2-hover.jpg"
+                                alt="Capa do jogo Forza Horizon 5">
+
+                        </div>
+
+                        <div class="produto-informacoes">
+
+                            <span class="produto-plataforma">Xbox</span>
+
+                            <h3>Forza Horizon 5</h3>
+
+                            <p class="produto-categoria">Corrida</p>
+
+                            <p class="produto-preco">R$ 149,90</p>
+
+                            <div class="produto-acoes">
+
+                                <button
+                                    type="button"
+                                    class="btn-detalhes"
+                                    data-id="2">
+                                    Ver detalhes
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="btn-adicionar"
+                                    data-id="2">
+                                    Adicionar ao carrinho
+                                </button>
+
+                            </div>
+
+                            <div class="detalhes-produto" hidden>
+                                <p>
+                                    Explore um mundo aberto inspirado no México
+                                    e participe de grandes corridas.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 3 -->
+
+                    <article
+                        class="card-produto"
+                        data-id="3"
+                        data-nome="Minecraft"
+                        data-plataforma="PC"
+                        data-categoria="Aventura"
+                        tabindex="0">
+
+                        <div class="produto-imagem">
+
+                            <img
+                                src="imagens/jogo3.jpg"
+                                data-hover="imagens/jogo3-hover.jpg"
+                                alt="Capa do jogo Minecraft">
+
+                        </div>
+
+                        <div class="produto-informacoes">
+
+                            <span class="produto-plataforma">PC</span>
+
+                            <h3>Minecraft</h3>
+
+                            <p class="produto-categoria">Aventura e sandbox</p>
+
+                            <p class="produto-preco">R$ 99,90</p>
+
+                            <div class="produto-acoes">
+
+                                <button
+                                    type="button"
+                                    class="btn-detalhes"
+                                    data-id="3">
+                                    Ver detalhes
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="btn-adicionar"
+                                    data-id="3">
+                                    Adicionar ao carrinho
+                                </button>
+
+                            </div>
+
+                            <div class="detalhes-produto" hidden>
+                                <p>
+                                    Construa, explore e sobreviva em um mundo
+                                    aberto cheio de possibilidades.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 4 -->
+
+                    <article
+                        class="card-produto"
+                        data-id="4"
+                        data-nome="Resident Evil 4"
+                        data-plataforma="PlayStation"
+                        data-categoria="Ação"
+                        tabindex="0">
+
+                        <div class="produto-imagem">
+
+                            <img
+                                src="imagens/jogo4.jpg"
+                                data-hover="imagens/jogo4-hover.jpg"
+                                alt="Capa do jogo Resident Evil 4">
+
+                        </div>
+
+                        <div class="produto-informacoes">
+
+                            <span class="produto-plataforma">PlayStation</span>
+
+                            <h3>Resident Evil 4</h3>
+
+                            <p class="produto-categoria">Ação e sobrevivência</p>
+
+                            <p class="produto-preco">R$ 179,90</p>
+
+                            <div class="produto-acoes">
+
+                                <button
+                                    type="button"
+                                    class="btn-detalhes"
+                                    data-id="4">
+                                    Ver detalhes
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="btn-adicionar"
+                                    data-id="4">
+                                    Adicionar ao carrinho
+                                </button>
+
+                            </div>
+
+                            <div class="detalhes-produto" hidden>
+                                <p>
+                                    Uma missão perigosa para resgatar a filha
+                                    do presidente em uma região misteriosa.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+                <p id="mensagemBusca" class="mensagem" aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CARRINHO DE COMPRAS
+        ====================================== -->
+
+        <section id="carrinho" class="secao-carrinho">
+
+            <div class="container">
+
+                <h2>Seu carrinho</h2>
+
+                <div id="mensagemCarrinho" aria-live="polite">
+                    Seu carrinho está vazio.
+                </div>
+
+                <div id="listaCarrinho"></div>
+
+                <div class="controle-quantidade">
+                </div>
+
+                <p class="total-carrinho">
+                    Total: <strong id="totalCarrinho">R$ 0,00</strong>
+                </p>
+
+                <div class="acoes-carrinho">
+
+                    <button type="button" id="btnLimparCarrinho">
+                        Limpar carrinho
+                    </button>
+
+                    <button type="button" id="btnFinalizarCompra">
+                        Finalizar compra
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CHECKOUT E CADASTRO
+        ====================================== -->
+
+        <section id="checkout" class="secao-checkout">
+
+            <div class="container">
+
+                <div class="titulo-secao">
+
+                    <span class="etiqueta">FINALIZE SUA COMPRA</span>
+
+                    <h2>Seus dados</h2>
+
+                    <p>
+                        Preencha as informações para simular seu pedido.
+                    </p>
+
+                </div>
+
+
+                <form id="formCheckout" novalidate>
+
+                    <div class="campo-formulario">
+
+                        <label for="nomeCliente">Nome completo</label>
+
+                        <input
+                            type="text"
+                            id="nomeCliente"
+                            name="nome"
+                            placeholder="Digite seu nome"
+                            required
+                            minlength="3">
+
+                        <small id="erroNome" class="mensagem-erro"></small>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="emailCliente">E-mail</label>
+
+                        <input
+                            type="email"
+                            id="emailCliente"
+                            name="email"
+                            placeholder="exemplo@email.com"
+                            required>
+
+                        <small id="erroEmail" class="mensagem-erro"></small>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="senhaCliente">Senha</label>
+
+                        <input
+                            type="password"
+                            id="senhaCliente"
+                            name="senha"
+                            placeholder="Crie uma senha"
+                            minlength="8"
+                            required>
+
+                        <div id="forcaSenha" aria-live="polite">
+                            Digite uma senha para verificar sua força.
+                        </div>
+
+                        <small id="erroSenha" class="mensagem-erro"></small>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="observacoes">Observações do pedido</label>
+
+                        <textarea
+                            id="observacoes"
+                            name="observacoes"
+                            rows="4"
+                            maxlength="200"
+                            placeholder="Escreva uma observação (opcional)"></textarea>
+
+                        <p>
+                            Caracteres:
+                            <span id="contadorCaracteres">0</span>/200
+                        </p>
+
+                    </div>
+
+
+                    <button type="submit" id="btnEnviarPedido">
+                        Confirmar pedido
+                    </button>
+
+                    <p id="mensagemFormulario" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+      
+<!-- Histórico das últimas compras -->
+<section id="historico-compras" class="historico-compras">
+    <div class="historico-cabecalho">
+        <div>
+            <span class="historico-etiqueta">SUA CONTA</span>
+            <h2>Histórico de compras</h2>
+            <p>Acompanhe seus pedidos recentes na Umbrella Games.</p>
+        </div>
+
+        <button id="limparHistorico" type="button">
+            Limpar histórico
+        </button>
+    </div>
+
+    <div id="listaHistorico">
+        <p class="historico-vazio">
+            Você ainda não realizou nenhuma compra.
+        </p>
+    </div>
+</section>
+
+
+        <!-- =====================================
+             SOBRE A LOJA [RODAPE]
+        ====================================== -->
+
+        <section id="sobre" class="secao-sobre">
+
+            <div class="container">
+
+                <h2>Sobre a Umbrella Games</h2>
+
+                <p>
+                    A Umbrella Games é uma loja virtual dedicada ao universo
+                    dos videogames, reunindo jogos de diferentes plataformas
+                    em um só lugar.
+                </p>
+
+                <p>
+                    Nossa proposta é oferecer uma experiência simples,
+                    interativa e acessível para quem ama jogar.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========
