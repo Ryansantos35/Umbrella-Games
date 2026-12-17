@@ -904,9 +904,10 @@ if (formularioCheckout) {
             } else if (produto.nome.includes("Minecraft")) {
                 imagem = "imagens/jogo3.jpg";
             } else if (produto.nome.includes("Resident Evil")) {
-                imagem = "imagens/jogo4.jpg";
-            }
-
+                imagem = "imagens/jogo4.jpg"
+            } else if (produto.nome.includes("Stardew Valley")) {
+    imagem = "imagens/jogo5.jpg";
+}
             return {
                 nome: produto.nome,
                 quantidade: produto.quantidade,
